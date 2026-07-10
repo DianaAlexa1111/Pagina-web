@@ -1,0 +1,63 @@
+<style>
+        body {
+            background-color: #1a1a1a;
+            color: white;
+            font-family: Arial, sans-serif;
+            padding: 40px;
+        }
+
+        .contenedor {
+            background-color: #262626;
+            width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .barra-superior {
+            font-size: 14px;
+            color: #b3b3b3;
+            margin-bottom: 20px;
+        }
+
+        .tarjeta-poster {
+            width: 100%;
+            height: 600px;
+            background-image: url("Captura de pantalla 2026-06-25 a la(s) 18.42.42.jpg");
+            background-size: cover;
+            background-position: center;
+            padding: 30px;
+            box-sizing: border-box;
+        }
+
+        .titulo-grande {
+            font-family: 'Arial Black', sans-serif;
+            font-size: 70px;
+            color: #3b509a;
+            text-transform: uppercase;
+            margin: 0;
+            line-height: 0.9;
+        }
+
+        .bloque-inferior {
+            margin-top: 10px;
+        }
+
+        .subtitulo-humbe {
+            font-family: 'Arial Black', sans-serif;
+            font-size: 45px;
+            color: #3b509a;
+            text-transform: uppercase;
+            margin: 0 0 10px 0;
+        }
+
+        .texto-biografia {
+            font-family: 'Courier New', Courier, monospace;
+            color: #000000;
+            font-size: 13px;
+            line-height: 1.4;
+            text-align: justify;
+            margin: 0;
+        }
+    </style>
+    
